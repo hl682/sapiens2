@@ -177,6 +177,7 @@ test_pipeline = [
             "orig_img_height",
             "orig_img_width",
             "img_shape",
+            "padding_size",
         ),
     ),
 ]
